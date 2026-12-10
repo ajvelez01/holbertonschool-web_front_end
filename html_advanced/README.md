@@ -27,3 +27,7 @@
 ## 6. Work, News, Testimonial articles
 
 - `6-index.html`: copy of `5-index.html` with three `article` elements inside each of the Works, Latest news and Testimonials sections.
+
+## 7. Navigation
+
+- `7-index.html`: copy of `6-index.html` with an empty `nav` inside `header`, replacing the Header text.
