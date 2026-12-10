@@ -11,3 +11,7 @@
 ## 2. The head
 
 - `2-index.html`: adds charset, viewport, title "Homepage - Techium", description and favicon links inside `head`.
+
+## 3. Simple header, main, footer
+
+- `3-index.html`: adds `header`, `main` and `footer` elements inside `body`, with the texts Header, Main content and Footer.
