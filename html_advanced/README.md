@@ -39,3 +39,7 @@
 ## 9. Level 2 headings
 
 - `9-index.html`: copy of `8-index.html` with an `h2` heading in each section of `main`.
+
+## 10. Level 3 headings
+
+- `10-index.html`: copy of `9-index.html` with `h3` headings in Services, Works, About Us and Latest news.
