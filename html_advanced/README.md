@@ -15,3 +15,7 @@
 ## 3. Simple header, main, footer
 
 - `3-index.html`: adds `header`, `main` and `footer` elements inside `body`, with the texts Header, Main content and Footer.
+
+## 4. Aside
+
+- `article.html`: copy of `3-index.html` with the title "Article - Techium" and an `aside` with the text Aside inside `main`.
