@@ -43,3 +43,7 @@
 ## 10. Level 3 headings
 
 - `10-index.html`: copy of `9-index.html` with `h3` headings in Services, Works, About Us and Latest news.
+
+## 11. Styleguide
+
+- `11-styleguide.html`: copy of `3-index.html` with title `Styleguide - Techium` and a section showing heading levels 1 to 6.
