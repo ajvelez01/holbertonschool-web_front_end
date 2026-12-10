@@ -23,3 +23,7 @@
 ## 5. Section
 
 - `5-index.html`: copy of `3-index.html` with seven `section` elements inside `main`: Hero, Services, Works, About, Latest news, Testimonials and Contact.
+
+## 6. Work, News, Testimonial articles
+
+- `6-index.html`: copy of `5-index.html` with three `article` elements inside each of the Works, Latest news and Testimonials sections.
