@@ -31,3 +31,7 @@
 ## 7. Navigation
 
 - `7-index.html`: copy of `6-index.html` with an empty `nav` inside `header`, replacing the Header text.
+
+## 8. Level 1 headings
+
+- `8-index.html`: copy of `7-index.html` with an `h1` element with the text Homepage inside `main`, before the sections.
