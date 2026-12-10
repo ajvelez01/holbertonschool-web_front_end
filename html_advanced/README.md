@@ -19,3 +19,7 @@
 ## 4. Aside
 
 - `article.html`: copy of `3-index.html` with the title "Article - Techium" and an `aside` with the text Aside inside `main`.
+
+## 5. Section
+
+- `5-index.html`: copy of `3-index.html` with seven `section` elements inside `main`: Hero, Services, Works, About, Latest news, Testimonials and Contact.
