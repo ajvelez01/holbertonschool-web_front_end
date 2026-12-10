@@ -7,3 +7,7 @@
 ## 1. Structure your webpage
 
 - `1-index.html`: copy of `0-index.html` with empty `head` and `body` sections inside `html`.
+
+## 2. The head
+
+- `2-index.html`: adds charset, viewport, title "Homepage - Techium", description and favicon links inside `head`.
