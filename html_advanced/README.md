@@ -63,3 +63,7 @@
 ## 15. Div
 
 - `15-index.html`: copy of `14-index.html` with a `div` wrapping the contents of `header`, each `section` and `footer`.
+
+## 16. Structure your sections
+
+- `16-index.html`: copy of `15-index.html` with each section split into a `header` and a sibling `div`.
