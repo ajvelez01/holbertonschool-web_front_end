@@ -51,3 +51,7 @@
 ## 12. Paragraphs
 
 - `12-index.html`: copy of `10-index.html` with paragraphs under each h2, in About Us, Latest news and Contact.
+
+## 13. Styleguide paragraphs
+
+- `13-styleguide.html`: copy of `11-styleguide.html` with a new section showing an h2 heading with subtitle and two paragraphs.
