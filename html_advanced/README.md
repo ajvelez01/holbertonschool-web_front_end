@@ -55,3 +55,7 @@
 ## 13. Styleguide paragraphs
 
 - `13-styleguide.html`: copy of `11-styleguide.html` with a new section showing an h2 heading with subtitle and two paragraphs.
+
+## 14. Span
+
+- `14-index.html`: copy of `12-index.html` with a `span` containing `Techium` before the `nav` in the first `header`.
