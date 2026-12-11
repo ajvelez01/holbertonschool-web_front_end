@@ -47,3 +47,7 @@
 ## 11. Styleguide
 
 - `11-styleguide.html`: copy of `3-index.html` with title `Styleguide - Techium` and a section showing heading levels 1 to 6.
+
+## 12. Paragraphs
+
+- `12-index.html`: copy of `10-index.html` with paragraphs under each h2, in About Us, Latest news and Contact.
