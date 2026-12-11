@@ -59,3 +59,7 @@
 ## 14. Span
 
 - `14-index.html`: copy of `12-index.html` with a `span` containing `Techium` before the `nav` in the first `header`.
+
+## 15. Div
+
+- `15-index.html`: copy of `14-index.html` with a `div` wrapping the contents of `header`, each `section` and `footer`.
