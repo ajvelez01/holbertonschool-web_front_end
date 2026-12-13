@@ -39,3 +39,7 @@
 ## 9. Links are decorated by default, time to remove them
 
 - `styles/9-style.css`: `text-decoration: none` on anchor elements.
+
+## 10. Centering the section titles
+
+- `styles/10-style.css`: `--section-header-align` set to `center` in `:root`, and `.section-header` with `text-align` using that variable.
