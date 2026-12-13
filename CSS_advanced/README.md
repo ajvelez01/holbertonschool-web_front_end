@@ -91,3 +91,7 @@
 ## 21. Simplify the col- selector
 
 - `styles/21-style.css`: `[class^="col-"]` with `float: left` and `padding: 0.5rem`, and `.col-1-3` and `.col-1-2` keeping only their widths.
+
+## 22. Add a dark theme to sections
+
+- `styles/22-style.css`: `[data-section-theme="dark"]` redefines `--text-color` and `--section-title-color` as white, with a black background.
