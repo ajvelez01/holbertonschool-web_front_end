@@ -139,3 +139,7 @@
 ## 31. Add quotes decoration on testimonials
 
 - `styles/31-style.css`: `.card-testimonial > .card-quote` set to relative, and its `::before` as an absolute opening quote (\201C) at -4.5rem top and -1rem left, color #efeded, font size 10rem and z-index -1.
+
+## 32. Incorporating transitions
+
+- `styles/32-style.css`: variables `--transition-duration` and `--transition-cubic-bezier` in `:root`, transform scale on hover for `card-image` (1.2) and `card-outer` (0.95), transitions on the nav bar, the button hover state (color and background-color) and the card image and inner layers.
