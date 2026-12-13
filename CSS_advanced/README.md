@@ -63,3 +63,7 @@
 ## 14. Resetting the CSS stylesheet for browser consistency
 
 - `styles/14-style.css`: normalize.css v8.0.1 at the top of the file, followed by the rules from task 13.
+
+## 15. Add universal box-sizing
+
+- `styles/15-style.css`: `box-sizing: border-box` for all elements and their `::before` and `::after`, placed before the `html` rule.
