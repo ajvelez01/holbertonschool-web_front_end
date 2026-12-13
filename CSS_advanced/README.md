@@ -71,3 +71,7 @@
 ## 16. Styling the container
 
 - `styles/16-style.css`: `.container` with `width: 960px` and equal `auto` left and right margins, placed after `.section-tagline`.
+
+## 17. Section and footer padding
+
+- `styles/17-style.css`: section, section-header, section-body, section-footer and footer padding from `:root` variables, with `section-footer` centered.
