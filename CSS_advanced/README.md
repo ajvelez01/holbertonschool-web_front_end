@@ -11,3 +11,7 @@
 ## 2. Do you know your color values?
 
 - `styles/2-style.css`: `body` and `a` with color `#161616`, `.visually-hidden` with `display: none`, and `.card-category` and `.section-tagline` with color `#D73953`.
+
+## 3. Reuse and repeat. A programmer's life should be simple with variables
+
+- `styles/3-style.css`: custom properties in `:root` for the color palette, `--text-color` for `body` and anchors, and `--color-primary` for `.card-category` and `.section-tagline`.
