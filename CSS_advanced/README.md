@@ -103,3 +103,7 @@
 ## 24. Add background and hover state to services
 
 - `styles/24-style.css`: `.card-services .card-title` without margin, `.card-services a` as a block with `2rem` padding and light grey background, and a primary background with white text and no decoration on hover.
+
+## 25. Add border to the button
+
+- `styles/25-style.css`: `button-*` variables in `:root`, `.button` with padding, border, font size and color, its hover state, and `--button-color` white in the dark theme.
