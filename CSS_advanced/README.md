@@ -107,3 +107,7 @@
 ## 25. Add border to the button
 
 - `styles/25-style.css`: `button-*` variables in `:root`, `.button` with padding, border, font size and color, its hover state, and `--button-color` white in the dark theme.
+
+## 26. Add border radius to images
+
+- `styles/26-style.css`: `.card-testimonial` centered, `.card-avatar` inside it as a 50% radius circle of 10rem, and the `cite` inside `.card-quote` as a block with top padding 1rem and the primary color.
