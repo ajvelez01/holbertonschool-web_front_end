@@ -1,0 +1,4 @@
+/* 1. Effortless transitions when scrolling: smooth scroll on the html element */
+html {
+  scroll-behavior: smooth;
+}
