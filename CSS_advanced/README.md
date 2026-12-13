@@ -58,10 +58,6 @@
 
 ## 14. Resetting the CSS stylesheet for browser consistency
 
-- `styles/14-style.css`: normalize.css at the top of the file, followed by the rules from task 13.
-
-## 14. Resetting the CSS stylesheet for browser consistency
-
 - `styles/14-style.css`: normalize.css v8.0.1 at the top of the file, followed by the rules from task 13.
 
 ## 15. Add universal box-sizing
@@ -122,19 +118,11 @@
 
 ## 29. Styling and custom properties for the nav
 
-- `styles/29-style.css`: `--nav-item-link-hover` set to `--color-white`, `.nav .nav-link::before` as an absolute empty bar with zero width and white background, and on `.nav .nav-item:hover` the bar turns primary and expands to 100% width.
-
-## 29. Styling and custom properties for the nav
-
 - `styles/29-style.css`: `--nav-item-link-hover` set to `--color-white`, `.nav .nav-link::before` as an absolute empty bar with zero width, 0.2rem height and white background, and on `.nav .nav-item:hover` the bar turns primary and expands to 100% width.
 
 ## 30. Fix the works section
 
 - `styles/30-style.css`: `.card-work` outer container relative with hidden overflow, image in `card-image` at 30rem height with object-fit cover, `card-inner` absolutely positioned over the card with a hover background, and `card-title` text centered, transparent by default and fully visible on hover, with its link as a block padded 45% and a full-cover `::after` layer.
-
-## 31. Add quotes decoration on testimonials
-
-- `styles/31-style.css`: `.card-testimonial .card-quote` set to relative, and its `::before` as an absolute opening quote (\201C) at -4.5rem top and -1rem left, color #efeded, font size 10rem and z-index -1.
 
 ## 31. Add quotes decoration on testimonials
 
