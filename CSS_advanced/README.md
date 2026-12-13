@@ -59,3 +59,7 @@
 ## 14. Resetting the CSS stylesheet for browser consistency
 
 - `styles/14-style.css`: normalize.css at the top of the file, followed by the rules from task 13.
+
+## 14. Resetting the CSS stylesheet for browser consistency
+
+- `styles/14-style.css`: normalize.css v8.0.1 at the top of the file, followed by the rules from task 13.
