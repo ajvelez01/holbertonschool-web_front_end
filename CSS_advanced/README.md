@@ -75,3 +75,7 @@
 ## 17. Section and footer padding
 
 - `styles/17-style.css`: section, section-header, section-body, section-footer and footer padding from `:root` variables, with `section-footer` centered.
+
+## 18. Customizing the navbar
+
+- `styles/18-style.css`: `.navbar-menu` floated right, `.nav` without spacing or list style, `.nav .nav-item` and `.nav .nav-link` styled from `nav-item-*` variables, and a primary color on hover.
