@@ -35,3 +35,7 @@
 ## 8. Defining line heights
 
 - `styles/8-style.css`: `--line-height-small`, `--line-height-base` and `--line-height-big` in `:root`, and `body` with `line-height-base`.
+
+## 9. Links are decorated by default, time to remove them
+
+- `styles/9-style.css`: `text-decoration: none` on anchor elements.
