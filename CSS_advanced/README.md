@@ -27,3 +27,7 @@
 ## 5. Variables for the font size
 
 - `styles/5-style.css`: `font-size-*` variables in `:root`, `html` at `62.5%` and `body` with `font-size-medium`.
+
+## 6. Variables for the font-weight
+
+- `styles/6-style.css`: `--font-weight-regular` and `--font-weight-bold` in `:root`, `body` with regular weight and headings with bold weight.
