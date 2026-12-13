@@ -31,3 +31,7 @@
 ## 6. Variables for the font-weight
 
 - `styles/6-style.css`: `--font-weight-regular` and `--font-weight-bold` in `:root`, `body` with regular weight and headings with bold weight.
+
+## 7. Integrating Google Fonts into the CSS file
+
+- `styles/7-style.css`: `Open Sans` as first choice for `--font-family-base` and `Raleway` as first choice for `--font-family-title`.
