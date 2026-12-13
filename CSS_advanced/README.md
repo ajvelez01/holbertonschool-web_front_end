@@ -67,3 +67,7 @@
 ## 15. Add universal box-sizing
 
 - `styles/15-style.css`: `box-sizing: border-box` for all elements and their `::before` and `::after`, placed before the `html` rule.
+
+## 16. Styling the container
+
+- `styles/16-style.css`: `.container` with `width: 960px` and equal `auto` left and right margins, placed after `.section-tagline`.
