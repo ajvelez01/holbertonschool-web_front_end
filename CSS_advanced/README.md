@@ -55,3 +55,7 @@
 ## 13. Pseudo Classes
 
 - `styles/13-style.css`: `a[href]` with `:visited` in italic, `:hover` underlined and `:active` with the light grey background.
+
+## 14. Resetting the CSS stylesheet for browser consistency
+
+- `styles/14-style.css`: normalize.css at the top of the file, followed by the rules from task 13.
