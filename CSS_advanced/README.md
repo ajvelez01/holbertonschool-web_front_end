@@ -99,3 +99,7 @@
 ## 23. Fix issues for dark theme
 
 - `styles/23-style.css`: `.footer-address` with `--text-color`, `.social-link` as a block, and `.social-link svg` filled with `--text-color`.
+
+## 24. Add background and hover state to services
+
+- `styles/24-style.css`: `.card-services .card-title` without margin, `.card-services a` as a block with `2rem` padding and light grey background, and a primary background with white text and no decoration on hover.
