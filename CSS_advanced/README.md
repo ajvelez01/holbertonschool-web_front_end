@@ -43,3 +43,7 @@
 ## 10. Centering the section titles
 
 - `styles/10-style.css`: `--section-header-align` set to `center` in `:root`, and `.section-header` with `text-align` using that variable.
+
+## 11. Add more styles to the section tagline
+
+- `styles/11-style.css`: `--section-tagline-transform` set to `uppercase` in `:root`, and `.section-tagline` with `font-family-title`, that transform and `font-weight-bold`.
