@@ -131,3 +131,7 @@
 ## 30. Fix the works section
 
 - `styles/30-style.css`: `.card-work` outer container relative with hidden overflow, image in `card-image` at 30rem height with object-fit cover, `card-inner` absolutely positioned over the card with a hover background, and `card-title` text centered, transparent by default and fully visible on hover, with its link as a block padded 45% and a full-cover `::after` layer.
+
+## 31. Add quotes decoration on testimonials
+
+- `styles/31-style.css`: `.card-testimonial .card-quote` set to relative, and its `::before` as an absolute opening quote (\201C) at -4.5rem top and -1rem left, color #efeded, font size 10rem and z-index -1.
