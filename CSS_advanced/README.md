@@ -115,3 +115,7 @@
 ## 27. Styling the section hero
 
 - `styles/27-style.css`: `.section-hero` with a 2-value background size (90rem auto), its `.section-title` with a bottom margin of 5rem, and its `.section-inner` with padding 10rem 40rem 2rem 0.
+
+## 28. Fixing the header and menu navigation bar
+
+- `styles/28-style.css`: six `header-*` variables in `:root`, `.header` padded with `--header-padding`, `.header-logo` positioned with `--header-logo-position`, and its link (`.header-logo a`) positioned with the display, position, top and left variables.
