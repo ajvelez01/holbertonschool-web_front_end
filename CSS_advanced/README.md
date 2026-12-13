@@ -87,3 +87,7 @@
 ## 20. Clear the grid
 
 - `styles/20-style.css`: `.row::after` with empty content, `display: table` and `clear: both`.
+
+## 21. Simplify the col- selector
+
+- `styles/21-style.css`: `[class^="col-"]` with `float: left` and `padding: 0.5rem`, and `.col-1-3` and `.col-1-2` keeping only their widths.
