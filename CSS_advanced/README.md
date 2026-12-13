@@ -119,3 +119,7 @@
 ## 28. Fixing the header and menu navigation bar
 
 - `styles/28-style.css`: six `header-*` variables in `:root`, `.header` padded with `--header-padding`, `.header-logo` positioned with `--header-logo-position`, and its link (`.header-logo a`) positioned with the display, position, top and left variables.
+
+## 29. Styling and custom properties for the nav
+
+- `styles/29-style.css`: `--nav-item-link-hover` set to `--color-white`, `.nav .nav-link::before` as an absolute empty bar with zero width and white background, and on `.nav .nav-item:hover` the bar turns primary and expands to 100% width.
