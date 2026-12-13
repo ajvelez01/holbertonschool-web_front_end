@@ -31,3 +31,7 @@
 ## 7. Integrating Google Fonts into the CSS file
 
 - `styles/7-style.css`: `Open Sans` as first choice for `--font-family-base` and `Raleway` as first choice for `--font-family-title`.
+
+## 8. Defining line heights
+
+- `styles/8-style.css`: `--line-height-small`, `--line-height-base` and `--line-height-big` in `:root`, and `body` with `line-height-base`.
