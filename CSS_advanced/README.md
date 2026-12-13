@@ -19,3 +19,7 @@
 ## 4. Variables for storing certain font types
 
 - `styles/4-style.css`: `--font-family-base` for `body` and `--font-family-title` for all heading levels, both with the same font list.
+
+## 5. Variables for the font size
+
+- `styles/5-style.css`: `font-size-*` variables in `:root`, `html` at `62.5%` and `body` with `font-size-medium`.
