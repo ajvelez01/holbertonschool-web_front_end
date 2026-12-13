@@ -7,3 +7,7 @@
 ## 1. Effortless transitions when scrolling
 
 - `styles/1-style.css`: smooth scrolling on the `html` element with `scroll-behavior: smooth`.
+
+## 2. Do you know your color values?
+
+- `styles/2-style.css`: `body` and `a` with color `#161616`, `.visually-hidden` with `display: none`, and `.card-category` and `.section-tagline` with color `#D73953`.
