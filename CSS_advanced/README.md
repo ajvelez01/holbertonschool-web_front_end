@@ -79,3 +79,7 @@
 ## 18. Customizing the navbar
 
 - `styles/18-style.css`: `.navbar-menu` floated right, `.nav` without spacing or list style, `.nav .nav-item` and `.nav .nav-link` styled from `nav-item-*` variables, and a primary color on hover.
+
+## 19. Grid styling and custom variables
+
+- `styles/19-style.css`: `--section-tagline-margin` in `:root`, `.section-tagline` with that margin, `ul.row` without spacing or list style, `.col-1-3` and `.col-1-2` floated left with widths and padding, `.footer-copyright` styled, and `.footer ul` aligned right.
