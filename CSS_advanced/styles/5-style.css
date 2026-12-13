@@ -1,4 +1,4 @@
-/* 5. Variables for the font size */
+/* Task 5: font size variables, based on 4-style.css */
 :root {
   --color-primary: #d73953;
   --color-black: #090909;
@@ -16,6 +16,7 @@
 }
 
 html {
+  scroll-behavior: smooth;
   font-size: 62.5%;
 }
 
