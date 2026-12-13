@@ -123,3 +123,7 @@
 ## 29. Styling and custom properties for the nav
 
 - `styles/29-style.css`: `--nav-item-link-hover` set to `--color-white`, `.nav .nav-link::before` as an absolute empty bar with zero width and white background, and on `.nav .nav-item:hover` the bar turns primary and expands to 100% width.
+
+## 29. Styling and custom properties for the nav
+
+- `styles/29-style.css`: `--nav-item-link-hover` set to `--color-white`, `.nav .nav-link::before` as an absolute empty bar with zero width, 0.2rem height and white background, and on `.nav .nav-item:hover` the bar turns primary and expands to 100% width.
