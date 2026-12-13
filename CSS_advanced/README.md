@@ -23,3 +23,7 @@
 ## 5. Variables for the font size
 
 - `styles/5-style.css`: `font-size-*` variables in `:root`, `html` at `62.5%` and `body` with `font-size-medium`.
+
+## 5. Variables for the font size
+
+- `styles/5-style.css`: `font-size-*` variables in `:root`, `html` at `62.5%` and `body` with `font-size-medium`.
