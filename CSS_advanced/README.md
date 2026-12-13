@@ -135,3 +135,7 @@
 ## 31. Add quotes decoration on testimonials
 
 - `styles/31-style.css`: `.card-testimonial .card-quote` set to relative, and its `::before` as an absolute opening quote (\201C) at -4.5rem top and -1rem left, color #efeded, font size 10rem and z-index -1.
+
+## 31. Add quotes decoration on testimonials
+
+- `styles/31-style.css`: `.card-testimonial > .card-quote` set to relative, and its `::before` as an absolute opening quote (\201C) at -4.5rem top and -1rem left, color #efeded, font size 10rem and z-index -1.
