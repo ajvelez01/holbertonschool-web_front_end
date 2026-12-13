@@ -15,3 +15,7 @@
 ## 3. Reuse and repeat. A programmer's life should be simple with variables
 
 - `styles/3-style.css`: custom properties in `:root` for the color palette, `--text-color` for `body` and anchors, and `--color-primary` for `.card-category` and `.section-tagline`.
+
+## 4. Variables for storing certain font types
+
+- `styles/4-style.css`: `--font-family-base` for `body` and `--font-family-title` for all heading levels, both with the same font list.
