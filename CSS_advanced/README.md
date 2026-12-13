@@ -95,3 +95,7 @@
 ## 22. Add a dark theme to sections
 
 - `styles/22-style.css`: `[data-section-theme="dark"]` redefines `--text-color` and `--section-title-color` as white, with a black background.
+
+## 23. Fix issues for dark theme
+
+- `styles/23-style.css`: `.footer-address` with `--text-color`, `.social-link` as a block, and `.social-link svg` filled with `--text-color`.
