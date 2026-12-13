@@ -51,3 +51,7 @@
 ## 12. Adding more styling to the section title
 
 - `styles/12-style.css`: `--section-title-margin` and `--section-title-color` in `:root`, and `.section-title` with `font-family-title`, `font-size-xx-large`, `font-weight-bold`, margin and color from those variables.
+
+## 13. Pseudo Classes
+
+- `styles/13-style.css`: `a[href]` with `:visited` in italic, `:hover` underlined and `:active` with the light grey background.
