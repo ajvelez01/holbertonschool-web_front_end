@@ -47,3 +47,7 @@
 ## 11. Add more styles to the section tagline
 
 - `styles/11-style.css`: `--section-tagline-transform` set to `uppercase` in `:root`, and `.section-tagline` with `font-family-title`, that transform and `font-weight-bold`.
+
+## 12. Adding more styling to the section title
+
+- `styles/12-style.css`: `--section-title-margin` and `--section-title-color` in `:root`, and `.section-title` with `font-family-title`, `font-size-xx-large`, `font-weight-bold`, margin and color from those variables.
