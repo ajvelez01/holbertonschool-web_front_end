@@ -111,3 +111,7 @@
 ## 26. Add border radius to images
 
 - `styles/26-style.css`: `.card-testimonial` centered, `.card-avatar` inside it as a 50% radius circle of 10rem, and the `cite` inside `.card-quote` as a block with top padding 1rem and the primary color.
+
+## 27. Styling the section hero
+
+- `styles/27-style.css`: `.section-hero` with a 2-value background size (90rem auto), its `.section-title` with a bottom margin of 5rem, and its `.section-inner` with padding 10rem 40rem 2rem 0.
